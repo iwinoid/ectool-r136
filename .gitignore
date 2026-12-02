@@ -1,0 +1,7 @@
+build/
+sources/
+pkg/
+src/
+*.o
+dist/
+*.pkg.tar.zst

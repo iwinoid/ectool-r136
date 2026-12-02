@@ -1,0 +1,4 @@
+#ifndef ECCOMPAT_BRILLO_EXPORT_H_
+#define ECCOMPAT_BRILLO_EXPORT_H_
+#define BRILLO_EXPORT
+#endif
